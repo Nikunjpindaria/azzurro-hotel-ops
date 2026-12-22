@@ -1,0 +1,22 @@
+{
+  "name": "azzurro-hotel-ops",
+  "version": "1.0.0",
+  "description": "Autonomous hotel operations agent for the CBIT PTE LTD / Azzurro Hotels AI Automation assessment.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node src/cli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "hotel-operations",
+    "automation",
+    "nodejs",
+    "event-driven",
+    "scheduling"
+  ],
+  "license": "MIT"
+}

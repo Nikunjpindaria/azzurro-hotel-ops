@@ -1,0 +1,19 @@
+# Secrets & local configuration
+.env
+.env.local
+.env.*.local
+
+# Runtime state, logs & operator files
+data/
+logs/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
